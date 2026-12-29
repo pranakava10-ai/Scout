@@ -1,0 +1,59 @@
+[data-testid="stMainBlockContainer"] {
+    max-width: 1120px;
+    padding: 3.75rem clamp(1rem, 4vw, 2.5rem) 3rem;
+}
+
+.st-key-scout_masthead {
+    padding: 0 0.25rem 1.2rem;
+    border-bottom: 1px solid #d7e2e6;
+    margin-bottom: 0.4rem;
+}
+
+.st-key-scout_masthead h1 {
+    font-size: clamp(2.65rem, 7vw, 4rem);
+    letter-spacing: -0.065em;
+    line-height: 1.05;
+    padding: 0;
+}
+
+.st-key-scout_masthead [data-testid="stCaptionContainer"] p {
+    font-size: 1rem;
+}
+
+:is(.st-key-scout_discovery, .st-key-scout_project, .st-key-scout_search, .st-key-scout_results) {
+    border-radius: 1rem;
+    padding: clamp(1rem, 3vw, 1.55rem);
+    box-shadow: 0 2px 6px rgb(21 45 59 / 7%);
+}
+
+:is(.st-key-scout_discovery, .st-key-scout_project, .st-key-scout_search, .st-key-scout_results) h3 {
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+    padding: 0;
+}
+
+.st-key-scout_project h4 {
+    font-size: 1.05rem;
+    line-height: 1.45;
+    padding: 0;
+}
+
+.st-key-scout_project [data-testid="stMetric"] {
+    background: color-mix(in srgb, currentColor 5%, transparent);
+    border-radius: 0.75rem;
+    padding: 0.75rem 0.85rem;
+}
+
+.st-key-scout_project [data-testid="stMetricValue"] {
+    font-size: clamp(1rem, 2.4vw, 1.45rem);
+}
+
+.st-key-scout_search {
+    border-top: 3px solid #0f766e;
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 3rem;
+    }
+}
