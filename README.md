@@ -46,6 +46,5 @@ Run the offline regression tests from the project folder:
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-## Résumé example
 
-> Built Scout, a Python and Streamlit dashboard that filters NIH-funded biotech prospects by city and award date and exports source-linked shortlists for consulting outreach.
+
